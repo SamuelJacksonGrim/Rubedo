@@ -133,6 +133,36 @@ Source: OPEN_METASTABILITY "Growth". Nothing knows the system's age; every lever
       testable shape is witness at full weight early, tapering after the view saturates (`2026-10-19-witness-activated`).
       Gate each on measured state (multi-source share, binding, receptivity), not a step count.
 
+## 2c · E8-EEA as a parallel processor (FEEL): research and specification
+
+**Status: research and specification. Unvalidated, not disproven.** The e8-eea emotion engine (`e8_eea_v5.py`,
+github.com/SamuelJacksonGrim/e8-eea) was tested on 2026-10-05 and independently revalidated on 2026-11-28 (Ember,
+reviewed and signed off by Raphael; private evidence package "e8-eea revalidation 2026-11-28" with hashed manifest,
+corrections log, controls and reproduction instructions). The historical implementation is materially defective:
+its Lyapunov gate cannot reject (0 of 996 evaluations per track × 3 seeds; the perturbed quantity never enters the
+dynamics it measures, and unmeasurable trajectories are accepted as stable), the free-energy change is zero for every
+candidate, F ignores its input, counterfactual candidates never reach evaluation, and the ablation doesn't isolate
+emotional modulation. No emergence result exists for that code. The theory (emotion from free-energy phase
+transitions, a hard stability veto, slow/fast timescale separation, a random-modulation control) is not refuted; it
+has never been implemented. The historical implementation stays untouched as the record.
+
+Rules for this line of work (Samuel and Raphael, 2026-11-28): the specification defines success, the tests enforce
+it, the implementation has to earn it. Tests are written before the successor and reviewed independently, like the
+math. Historical reproduction tests must reproduce the documented defects; acceptance tests must fail against them.
+Every claimed component must show sensitivity to what it depends on, downstream consequences, positive and negative
+controls, detection of disconnected or bypassed dependencies, explicit handling of invalid or unmeasurable states,
+and reproducibility under controlled randomness. Every state-changing path is mapped; nothing reaches protected state
+except through `arbitrate()`.
+
+- [ ] 1. Mathematical reconstruction of the intended architecture
+- [ ] 2. Definition of the complete system state and its dynamics
+- [ ] 3. Component specifications and causal dependency mapping
+- [ ] 4. Independent mathematical review
+- [ ] 5. Acceptance and falsification test design (independently reviewed)
+- [ ] 6. Isolated successor implementation
+- [ ] 7. Controlled experimental validation
+- [ ] 8. Integration assessment for Rubedo
+
 ## 3 · Widening (Rubedo's original job)
 
 Source: [`WIDENING_PLAN.md`](WIDENING_PLAN.md).
